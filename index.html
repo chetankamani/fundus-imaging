@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive learning resource for fundus imaging, retinal image processing, vessel segmentation and AI research.">
+<meta name="author" content="Kamani Chetankumar Chandulal">
+<title>Fundus Imaging | From Retina to AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">F</span><span>Fundus<span class="brand-light">Lab</span></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#journey">Learning path</a><a href="#anatomy">Anatomy</a><a href="#camera-demo">Camera optics</a><a href="#playground">Image lab</a><a href="#ai">AI methods</a><a href="#papers">Papers</a>
+  </nav>
+  <a class="nav-cta" href="#playground">Explore image lab <span>↗</span></a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> AN INTERACTIVE LEARNING RESOURCE</div>
+    <h1>See the retina.<br><em>Understand the image.</em></h1>
+    <p class="hero-lede">Explore how retinal fundus photographs are acquired, enhanced, segmented and interpreted — from fundamental anatomy to modern AI-based analysis.</p>
+    <div class="hero-actions"><a class="button primary" href="#journey">Start the learning path <span>→</span></a><a class="text-link" href="#papers">Browse research papers ↗</a></div>
+    <div class="hero-meta"><span>01 — Imaging fundamentals</span><span>02 — Image processing</span><span>03 — AI research</span></div>
+  </div>
+  <div class="hero-art">
+    <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+    <div class="retina-frame"><div class="retina-glow"></div><div class="retina-vessels"></div><div class="retina-disc"></div><div class="retina-macula"></div><span class="scan-label">RETINAL FIELD / 01</span></div>
+    <div class="float-card card-top"><span class="mini-dot"></span> COLOR FUNDUS IMAGE <b>RGB</b></div>
+    <div class="float-card card-bottom"><span class="metric-icon">⌁</span><div><b>Vascular network</b><small>Arteries · Veins · Capillaries</small></div></div>
+  </div>
+</section>
+
+<section class="stats-strip">
+  <div><strong>01</strong><span>Image acquisition</span></div><div><strong>02</strong><span>Preprocessing</span></div><div><strong>03</strong><span>Segmentation</span></div><div><strong>04</strong><span>Evaluation</span></div>
+</section>
+
+<section class="section intro-grid" id="anatomy">
+  <div><div class="eyebrow">THE FOUNDATIONS</div><h2>What is <em>fundus imaging?</em></h2></div>
+  <div class="intro-text"><p>Fundus photography is a non-invasive imaging technique used to capture the interior surface of the eye, including the retina, optic disc, macula and retinal blood vessels.</p><p>These images support clinical assessment and computational research, including vessel analysis, diabetic retinopathy screening and glaucoma-related studies.</p></div>
+</section>
+
+<section class="anatomy-section">
+  <div class="anatomy-visual">
+    <div class="retina-large"><div class="retina-vessels"></div><div class="retina-disc"></div><div class="retina-macula"></div></div>
+    <span class="annotation ann-disc">Optic disc <i></i></span><span class="annotation ann-macula"><i></i> Macula</span><span class="annotation ann-vessels">Retinal vessels <i></i></span>
+  </div>
+  <div class="anatomy-copy">
+    <div class="eyebrow">ANATOMICAL LANDMARKS</div><h3>Read the structures<br>within the image.</h3>
+    <div class="landmark"><b>01 / Optic disc</b><p>Bright circular region where the optic nerve exits the eye and retinal vessels converge.</p></div>
+    <div class="landmark"><b>02 / Macula</b><p>Central retinal region responsible for detailed central vision; the fovea lies at its center.</p></div>
+    <div class="landmark"><b>03 / Retinal vessels</b><p>Arteries and veins form a branching vascular network across the retinal surface.</p></div>
+  </div>
+</section>
+
+<section class="section journey-section" id="journey">
+  <div class="section-heading"><div><div class="eyebrow">FOLLOW THE WORKFLOW</div><h2>The fundus imaging <em>journey.</em></h2></div><p>Move from image capture to quantitative analysis. Each stage introduces the key idea, its purpose and the next step in the pipeline.</p></div>
+  <div class="journey-grid">
+    <article class="journey-card"><span class="step-num">01</span><div class="journey-icon">◎</div><h3>Image acquisition</h3><p>Capture a color photograph of the retina using a fundus camera.</p><a href="#acquisition">Explore stage ↗</a></article>
+    <article class="journey-card"><span class="step-num">02</span><div class="journey-icon">◐</div><h3>Preprocessing</h3><p>Improve contrast and prepare the image for downstream analysis.</p><a href="#playground">Explore stage ↗</a></article>
+    <article class="journey-card"><span class="step-num">03</span><div class="journey-icon">⌘</div><h3>Segmentation</h3><p>Separate vessels and identify their structures at pixel level.</p><a href="#ai">Explore stage ↗</a></article>
+    <article class="journey-card"><span class="step-num">04</span><div class="journey-icon">⌁</div><h3>Evaluation</h3><p>Measure overlap, detection quality and vascular connectivity.</p><a href="#evaluation">Explore stage ↗</a></article>
+  </div>
+</section>
+
+<section class="split-section" id="acquisition">
+  <div class="split-image camera-visual"><div class="camera-ring"></div><div class="camera-core">◉</div><span>OPTICAL IMAGING</span></div>
+  <div class="split-copy"><div class="eyebrow">STAGE 01 / ACQUISITION</div><h2>From eye to <em>digital image.</em></h2><p>A fundus camera illuminates the retina and captures reflected light to produce a color image. The resulting photograph contains anatomical details and vascular patterns that can be reviewed by clinicians or analyzed computationally.</p><ul class="clean-list"><li>Color fundus photography (CFP)</li><li>Field of view and image resolution</li><li>Image quality, illumination and focus</li></ul><div class="note">Research note: image quality and field-of-view variation can affect the reliability of automated image analysis.</div></div>
+</section>
+
+
+<section class="camera-demo-section" id="camera-demo">
+  <div class="section-heading">
+    <div><div class="eyebrow">HOW THE CAMERA WORKS</div><h2>Follow the light.<br><em>Capture the retina.</em></h2></div>
+    <p>An interactive, simplified optical diagram showing how a fundus camera illuminates the retina and records the reflected light as a digital photograph.</p>
+  </div>
+  <div class="camera-demo-layout">
+  <div class="camera-demo-shell">
+    <div class="optics-stage">
+      <div class="optics-topline"><span><i class="live-dot"></i> OPTICAL PATHWAY SIMULATOR</span><span>SCHEMATIC · NOT TO SCALE</span></div>
+      <svg class="optics-svg" viewBox="0 0 1000 440" role="img" aria-label="Simplified fundus camera optical pathway: illumination light passes through camera optics and the pupil to illuminate the retina; reflected retinal light returns through imaging optics to a camera sensor.">
+        <defs>
+          <radialGradient id="eyeFill" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#f3d8c3"/><stop offset=".42" stop-color="#d9a58c"/><stop offset=".78" stop-color="#b8756b"/><stop offset="1" stop-color="#713c40"/></radialGradient>
+          <linearGradient id="lensFill" x1="0" x2="1"><stop offset="0" stop-color="#a9d9d0" stop-opacity=".35"/><stop offset=".5" stop-color="#d5f1e8" stop-opacity=".8"/><stop offset="1" stop-color="#83bcb0" stop-opacity=".35"/></linearGradient>
+          <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#4a9bd5"/></marker>
+          <marker id="arrowGold" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#e3a34f"/></marker>
+          <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          <filter id="softShadow" x="-30%" y="-30%" width="170%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dx="5" dy="10" result="offset"/><feComponentTransfer><feFuncA type="linear" slope=".38"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          <linearGradient id="housingSide" x1="0" x2="1"><stop stop-color="#0d2b25"/><stop offset="1" stop-color="#315e4e"/></linearGradient>
+        </defs>
+        <!-- Camera housing with a shallow 3-D side face -->
+        <path d="M54 116 L319 116 L341 136 L341 306 L319 326 L54 326Z" fill="url(#housingSide)" stroke="#527768" stroke-width="1.5"/>
+        <rect x="34" y="116" width="285" height="210" rx="22" fill="#24483f" stroke="#79a58f" stroke-width="2" filter="url(#softShadow)"/>
+        <rect x="51" y="135" width="250" height="172" rx="14" fill="#17372f" stroke="#527768"/>
+        <text x="176" y="102" fill="#d7e8df" font-size="15" text-anchor="middle" font-weight="700">FUNDUS CAMERA</text>
+        <!-- Light source -->
+        <rect x="70" y="163" width="64" height="42" rx="8" fill="#f3d69a" stroke="#e8bb69"/>
+        <circle cx="102" cy="184" r="11" fill="#fff4c9" filter="url(#glow)"/>
+        <text x="102" y="225" fill="#d6e5dc" font-size="12" text-anchor="middle">Light source</text>
+        <!-- Sensor -->
+        <rect x="70" y="246" width="64" height="35" rx="5" fill="#315e72" stroke="#8cc6d5"/>
+        <rect x="81" y="253" width="42" height="21" rx="2" fill="#9dd7dc"/>
+        <text x="102" y="298" fill="#d6e5dc" font-size="12" text-anchor="middle">CCD / CMOS</text>
+        <!-- Beam splitter -->
+        <path d="M185 155 L224 194 L185 233 L146 194 Z" fill="#a7d9cf" fill-opacity=".5" stroke="#d1f0e8" stroke-width="2"/>
+        <text x="185" y="253" fill="#d6e5dc" font-size="11" text-anchor="middle">Beam splitter</text>
+        <!-- Objective lens -->
+        <path d="M285 154 Q310 220 285 288 Q267 220 285 154Z" fill="url(#lensFill)" stroke="#b8e1d8" stroke-width="2"/>
+        <text x="282" y="309" fill="#d6e5dc" font-size="11" text-anchor="middle">Objective lens</text>
+        <!-- Eye -->
+        <path d="M500 220 Q590 65 775 220 Q590 375 500 220Z" fill="url(#eyeFill)" stroke="#f0c8ad" stroke-width="3" filter="url(#softShadow)"/>
+        <path d="M516 218 Q595 104 733 220 Q595 337 516 222Z" fill="#f2d8c4" fill-opacity=".42" stroke="#ffe5d1" stroke-opacity=".35" stroke-width="2"/>
+        <path d="M560 137 Q644 91 715 153" fill="none" stroke="#fff0df" stroke-opacity=".38" stroke-width="9" stroke-linecap="round"/>
+        <path d="M500 220 Q480 165 505 128 Q530 165 520 220 Q530 275 505 312 Q480 275 500 220Z" fill="#b4d6d1" fill-opacity=".65" stroke="#d6eeea" stroke-width="2"/>
+        <ellipse cx="510" cy="220" rx="10" ry="34" fill="#182d2b"/>
+        <text x="625" y="80" fill="#e9f1eb" font-size="15" text-anchor="middle" font-weight="700">EYE</text>
+        <text x="510" y="365" fill="#dce9e1" font-size="12" text-anchor="middle">Pupil</text>
+        <!-- Retina curve and vessels -->
+        <path d="M746 145 Q823 220 746 295" fill="none" stroke="#f4c0a3" stroke-width="17" stroke-linecap="round"/>
+        <path d="M746 145 Q823 220 746 295" fill="none" stroke="#9b4842" stroke-width="3"/>
+        <path d="M750 220 l38 -30 m-38 30 l42 23 m-42 -23 l-7 -47 m7 47 l-10 48" stroke="#8d3938" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="750" cy="220" r="10" fill="#f5d39c" filter="url(#glow)"/>
+        <path d="M755 157 Q800 220 755 283" fill="none" stroke="#ffd9b9" stroke-opacity=".55" stroke-width="3"/>
+        <text x="837" y="220" fill="#f3d5c5" font-size="13" font-weight="700">RETINA</text>
+        <text x="837" y="239" fill="#c8d8ce" font-size="10">Vascular layer</text>
+        <!-- Illumination path -->
+        <path class="light-path path-illumination" d="M135 184 L185 184 L285 184 L500 184 L738 205" fill="none" stroke="#4a9bd5" stroke-width="5" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+        <!-- Return path -->
+        <path class="light-path path-return" d="M738 236 L500 258 L285 258 L185 194 L135 263" fill="none" stroke="#e3a34f" stroke-width="5" stroke-linecap="round" marker-end="url(#arrowGold)"/>
+        <path d="M185 194 L151 263" stroke="#e3a34f" stroke-width="3" stroke-dasharray="5 5" fill="none"/>
+        <!-- labels -->
+        <rect x="337" y="143" width="125" height="25" rx="12" fill="#24483f"/><text x="399" y="160" fill="#9bd0ed" font-size="11" text-anchor="middle">Illumination light</text>
+        <rect x="337" y="274" width="125" height="25" rx="12" fill="#24483f"/><text x="399" y="291" fill="#f2c27f" font-size="11" text-anchor="middle">Reflected light</text>
+        <text x="174" y="350" fill="#b9cec3" font-size="10" text-anchor="middle">Light is directed through</text>
+        <text x="174" y="364" fill="#b9cec3" font-size="10" text-anchor="middle">separate optical paths</text>
+      </svg>
+      <div class="optics-legend"><span><i class="legend-blue"></i> Illumination path</span><span><i class="legend-gold"></i> Retinal reflected light</span></div>
+    </div>
+    <div class="camera-steps">
+      <div class="camera-step-copy">
+        <div class="eyebrow" id="cameraStepKicker">STEP 01 / ILLUMINATION</div>
+        <h3 id="cameraStepTitle">Light is generated inside the camera.</h3>
+        <p id="cameraStepText">A controlled flash or illumination source produces light. The camera's illumination optics shape and direct this light toward the eye.</p>
+      </div>
+      <div class="camera-step-controls">
+        <div class="camera-step-count"><b id="cameraStepNumber">01</b><span> / 06</span></div>
+        <div class="camera-progress"><span id="cameraProgress"></span></div>
+        <div class="camera-step-buttons"><button class="button subtle" id="cameraPrev" disabled>← Previous</button><button class="button primary" id="cameraNext">Next step →</button></div>
+      </div>
+    </div>
+  </div>
+  <aside class="real-fundus-card" aria-label="Example of a real color fundus photograph">
+    <div class="real-fundus-kicker"><span class="live-dot"></span> REAL RETINAL PHOTOGRAPH</div>
+    <a class="real-fundus-image-link" href="https://commons.wikimedia.org/wiki/File:Fundus_photograph_of_normal_left_eye.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open the original fundus photograph source">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Fundus_photograph_of_normal_left_eye.jpg" alt="Real color fundus photograph of a healthy left eye showing the optic disc, macula and branching retinal blood vessels" loading="lazy">
+    </a>
+    <h3>What the camera captures</h3>
+    <p>A real color fundus photograph of a healthy retina. Compare this circular retinal view with the simplified optical pathway shown in the simulator.</p>
+    <ul class="fundus-landmarks"><li><span></span><b>Optic disc</b> — bright region where vessels emerge</li><li><span></span><b>Macula</b> — darker central region</li><li><span></span><b>Retinal vessels</b> — branching arteries and veins</li></ul>
+    <div class="fundus-credit">Image: Mikael Häggström · CC0 1.0 Public Domain<br><a href="https://commons.wikimedia.org/wiki/File:Fundus_photograph_of_normal_left_eye.jpg" target="_blank" rel="noopener noreferrer">View image source and license ↗</a></div>
+  </aside>
+  </div>
+  <p class="camera-caption">Optical layouts vary between fundus camera designs. This simplified schematic illustrates the general illumination and image-capture principle; it is not a manufacturer-specific optical blueprint.</p>
+</section>
+
+<section class="lab-section" id="playground">
+  <div class="section-heading"><div><div class="eyebrow">INTERACTIVE IMAGE LAB</div><h2>Explore preprocessing <em>step by step.</em></h2></div><p>Upload a retinal image and inspect common preprocessing operations directly in your browser. Your image is processed locally and is not uploaded to a server.</p></div>
+  <div class="lab-shell">
+    <div class="lab-controls">
+      <label class="upload-box" for="imageUpload"><span class="upload-icon">↑</span><b>Upload a fundus image</b><small>PNG, JPG or JPEG · processed locally</small><input type="file" id="imageUpload" accept="image/*"></label>
+      <div class="stage-list" id="stageList">
+        <button class="stage active" data-stage="0"><span>01</span><b>Original image</b><i>RGB input</i></button>
+        <button class="stage" data-stage="1"><span>02</span><b>Green channel</b><i>Channel extraction</i></button>
+        <button class="stage" data-stage="2"><span>03</span><b>Contrast enhancement</b><i>CLAHE-like local equalization</i></button>
+        <button class="stage" data-stage="3"><span>04</span><b>Sharpening</b><i>Detail enhancement</i></button>
+      </div>
+      <div class="lab-disclaimer">This educational demo illustrates basic image-processing operations. It is not a clinical diagnostic tool and does not reproduce a validated research pipeline.</div>
+    </div>
+    <div class="lab-view">
+      <div class="viewer-head"><div><span class="live-dot"></span><b id="stageTitle">Original image</b></div><span id="imageStatus">DEMO IMAGE</span></div>
+      <div class="canvas-wrap"><canvas id="imageCanvas" width="900" height="600"></canvas><div class="canvas-empty" id="canvasEmpty"><div class="empty-retina">◎</div><b>Your image will appear here</b><span>Upload a fundus photograph to begin exploring.</span></div></div>
+      <div class="viewer-foot"><span id="stageDescription">The original color fundus photograph is the input to the processing pipeline.</span><span id="dimensions">—</span></div>
+      <div class="viewer-actions"><button class="button subtle" id="resetImage">Reset image</button><button class="button primary" id="nextStage">Next stage →</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="section ai-section" id="ai">
+  <div class="section-heading"><div><div class="eyebrow">STAGE 03 / COMPUTATIONAL ANALYSIS</div><h2>From pixels to <em>vascular maps.</em></h2></div><p>Deep learning models learn visual patterns from annotated retinal images and predict structures such as vessels, arteries and veins.</p></div>
+  <div class="model-flow">
+    <div class="flow-node"><div class="flow-symbol">▧</div><b>Fundus image</b><small>RGB input</small></div><div class="flow-arrow">→</div>
+    <div class="flow-node"><div class="flow-symbol">⌘</div><b>Encoder</b><small>Feature extraction</small></div><div class="flow-arrow">→</div>
+    <div class="flow-node"><div class="flow-symbol">◈</div><b>Decoder</b><small>Spatial reconstruction</small></div><div class="flow-arrow">→</div>
+    <div class="flow-node output-node"><div class="flow-symbol">▦</div><b>Segmentation map</b><small>Pixel-wise prediction</small></div>
+  </div>
+  <div class="method-grid">
+    <article><span>01</span><h3>Classical methods</h3><p>Filtering, morphological operations, matched filters and vessel enhancement approaches.</p></article>
+    <article><span>02</span><h3>CNN architectures</h3><p>U-Net and attention-based encoder-decoder networks for dense pixel-level prediction.</p></article>
+    <article><span>03</span><h3>Emerging architectures</h3><p>Transformers and state-space models, including Mamba-based approaches, for visual representation learning.</p></article>
+  </div>
+</section>
+
+<section class="evaluation-section" id="evaluation">
+  <div class="section-heading"><div><div class="eyebrow">STAGE 04 / MODEL EVALUATION</div><h2>Evaluate beyond <em>accuracy.</em></h2></div><p>Retinal vessel segmentation is challenging because vessels occupy a relatively small fraction of the image and form thin, connected structures.</p></div>
+  <div class="metrics-grid">
+    <article><b>Dice coefficient</b><strong>Overlap</strong><p>Measures agreement between predicted and reference segmentation masks.</p><code>2TP / (2TP + FP + FN)</code></article>
+    <article><b>Intersection over Union</b><strong>Overlap</strong><p>Measures the intersection relative to the union of prediction and ground truth.</p><code>TP / (TP + FP + FN)</code></article>
+    <article><b>AUROC / AUPR</b><strong>Threshold-based</strong><p>Summarize discrimination across thresholds using ROC and precision-recall curves.</p><code>ROC: TPR vs FPR</code></article>
+    <article><b>clDice</b><strong>Topology-aware</strong><p>Emphasizes the connectivity and continuity of thin tubular structures.</p><code>Centerline-aware overlap</code></article>
+  </div>
+</section>
+
+<section class="papers-section" id="papers">
+  <div class="section-heading"><div><div class="eyebrow">READ THE LITERATURE</div><h2>Research that shaped <em>the field.</em></h2></div><p>A starting collection of influential papers and resources. Use the DOI or publisher links to verify bibliographic details and access the original work.</p></div>
+  <div class="paper-list">
+    <article class="paper"><div class="paper-year">2004</div><div><h3>Ridge-based vessel segmentation in color images of the retina</h3><p>Staal et al. · IEEE Transactions on Medical Imaging · Classical retinal vessel segmentation.</p><a href="https://doi.org/10.1109/TMI.2004.825627" target="_blank" rel="noopener">Open DOI ↗</a></div><span class="paper-tag">Vessel segmentation</span></article>
+    <article class="paper"><div class="paper-year">2012</div><div><h3>An ensemble classification-based approach applied to retinal blood vessel segmentation</h3><p>Fraz et al. · IEEE Transactions on Biomedical Engineering · Automated vessel segmentation.</p><a href="https://doi.org/10.1109/TBME.2012.2205687" target="_blank" rel="noopener">Search publication ↗</a></div><span class="paper-tag">Vessel segmentation</span></article>
+    <article class="paper"><div class="paper-year">2015</div><div><h3>U-Net: Convolutional Networks for Biomedical Image Segmentation</h3><p>Ronneberger, Fischer and Brox · MICCAI · Encoder-decoder architecture for biomedical segmentation.</p><a href="https://doi.org/10.1007/978-3-319-24574-4_28" target="_blank" rel="noopener">Open DOI ↗</a></div><span class="paper-tag">Deep learning</span></article>
+    <article class="paper"><div class="paper-year">2016</div><div><h3>DeepVessel: Retinal vessel segmentation via deep learning and conditional random field</h3><p>Fu et al. · MICCAI · Deep learning for retinal vessel segmentation.</p><a href="https://scholar.google.com/scholar?q=DeepVessel+Retinal+vessel+segmentation+via+deep+learning+and+conditional+random+field" target="_blank" rel="noopener">Find paper ↗</a></div><span class="paper-tag">Deep learning</span></article>
+    <article class="paper"><div class="paper-year">2021</div><div><h3>ROSE: A Retinal OCT-Angiography Vessel Segmentation Dataset and New Model</h3><p>Ma et al. · IEEE Transactions on Medical Imaging · OCTA vessel segmentation benchmark and model.</p><a href="https://doi.org/10.1109/TMI.2020.3042802" target="_blank" rel="noopener">Open DOI ↗</a></div><span class="paper-tag">Dataset / A-V</span></article>
+  </div>
+  <div class="citation-note"><b>For researchers</b><p>Add dataset-specific papers, benchmark protocols and BibTeX entries alongside each method. Confirm author order, page numbers and DOI against the publisher before citing in a manuscript.</p></div>
+</section>
+
+<section class="closing">
+  <div class="eyebrow">KEEP EXPLORING</div><h2>Better understanding begins<br>with <em>better visualization.</em></h2><p>A learning resource for retinal imaging, computer vision and medical AI.</p><a class="button light" href="#home">Back to top ↑</a>
+</section>
+</main>
+
+<section class="references-section" id="references">
+  <div class="section-heading"><div><div class="eyebrow">FURTHER READING</div><h2>Research <em>references</em></h2></div></div>
+  <div class="paper-list">
+
+      <article class="paper-card">
+        <div class="paper-year">2010</div>
+        <div>
+          <h3>Retinal Imaging and Image Analysis</h3>
+          <p>M. D. Abràmoff, M. K. Garvin, and M. Sonka · <em>IEEE Reviews in Biomedical Engineering</em>, vol. 3, pp. 169–208, 2010.</p>
+          <p>A broad review of retinal imaging, including 2-D fundus photography, retinal image analysis, and 3-D optical coherence tomography.</p>
+          <a href="https://doi.org/10.1109/RBME.2010.2084567" target="_blank" rel="noopener">Open DOI ↗</a>
+        </div>
+      </article>
+
+  </div>
+</section>
+<footer><a class="brand" href="#home"><span class="brand-mark">F</span><span>Fundus<span class="brand-light">Lab</span></span></a><span>Created by <strong class="author-name">Kamani Chetankumar Chandulal</strong></span><span>Educational resource · Not for clinical diagnosis</span><span>© <span id="year"></span> FundusLab</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
